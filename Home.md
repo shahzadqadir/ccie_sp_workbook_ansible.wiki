@@ -1,8 +1,7 @@
 Welcome to the ccie_sp_workbook_ansible wiki!
 
-<p>
 ### Current Status
-
+```
 tree
 1. .
 ├── directory_structure.txt
@@ -121,4 +120,4 @@ tree
 │           └── task_2.8_ospf3_pathselection_xr.j2
 ├── prep_for_ansible.txt
 └── README.md
-</p>
+```
