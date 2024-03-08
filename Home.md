@@ -1,6 +1,6 @@
 Welcome to the ccie_sp_workbook_ansible wiki!
 
-### Current Status
+### Current Directory Structure
 ```
 tree
 1. .
